@@ -11,7 +11,7 @@
  - :office: IT Junior Development Officer at Corona Food Industries, where I turn what teams like Finance and Procurement need into Dynamics 365 F&O reports and customizations
  - :rocket: Shipped Scorify, an exam grader used by AUC's Physics and Chemistry departments, and [Beta LMS](https://beta-lms-demo.beta-lms.com/), a learning platform used by 1,000+ students
  - :hammer_and_wrench: Now building a bilingual ordering and loyalty platform for Gio Specialty Coffee in Cairo, launching January 2027
- - :raising_hand_man: Find me on [**mikhaelkhalil.me**](https://mikhaelmounay.github.io/personal-website/) and [LinkedIn](https://www.linkedin.com/in/mikhaelmounay/)
+ - :raising_hand_man: Find me on [**my website**](https://mikhaelmounay.github.io/personal-website/) and [LinkedIn](https://www.linkedin.com/in/mikhaelmounay/)
 <br>
 
 ### Skills
@@ -73,7 +73,7 @@
 <!-- Contact -->
 
 <div align="center">
- <a target="_blank" href="https://mikhaelmounay.github.io/personal-website/"><img src="https://img.shields.io/badge/Website-mikhaelkhalil.me-4285F4?logo=Google%20Chrome&logoColor=white&style=flat-square"></a>
+ <a target="_blank" href="https://mikhaelmounay.github.io/personal-website/"><img src="https://img.shields.io/badge/Website-mikhaelmounay.github.io-4285F4?logo=Google%20Chrome&logoColor=white&style=flat-square"></a>
  &nbsp;
  <a target="_blank" href="https://www.linkedin.com/in/mikhaelmounay/"><img src="https://img.shields.io/badge/LinkedIn-Mikhael%20Khalil-0A66C2?logo=LinkedIn&logoColor=white&style=flat-square"></a>
  &nbsp;
