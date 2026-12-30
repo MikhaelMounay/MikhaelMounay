@@ -61,13 +61,6 @@
  <img src="https://img.shields.io/badge/-Sass-CC6699?style=flat&logo=Sass&logoColor=white">
 </div>
 
-<!-- GitHub Stats -->
-
-<br>
-
-| <a href="https://github.com/MikhaelMounay?tab=repositories"><img align="center" src="https://github-readme-stats.vercel.app/api?username=MikhaelMounay&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" /></a> | <a href="https://github.com/MikhaelMounay?tab=repositories"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MikhaelMounay&show_icons=true&theme=transparent&hide_border=true&langs_count=10&layout=compact&hide=html&exclude_repo=personal-website" /></a> |
-| ------------- | ------------- |
-
 <br>
 
 <!-- Contact -->
